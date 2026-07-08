@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/cacaeater652/Baddies-controller-setup-2.0/84fcfcf4a8eb1a6c4e936532ff22439dc3c7d489/Controller"))()
